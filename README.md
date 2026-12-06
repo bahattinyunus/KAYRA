@@ -252,3 +252,6 @@ Ya gaflet uykusuna geri dönüp saniyelerle harcanan bir "tüketici" olarak öle
 > Bu manifesto, statik bir metin değildir. O, yaşayan, kodlanan ve her gün seccadede ve sahada kanatılan bir iradenin dijital tecellisidir. 
 > **KAYRA protokollerine sadık kal. Karargah seni bekliyor.**
 
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
