@@ -252,10 +252,12 @@ Ya gaflet uykusuna geri dönüp saniyelerle harcanan bir "tüketici" olarak öle
 > Bu manifesto, statik bir metin değildir. O, yaşayan, kodlanan ve her gün seccadede ve sahada kanatılan bir iradenin dijital tecellisidir. 
 > **KAYRA protokollerine sadık kal. Karargah seni bekliyor.**
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
